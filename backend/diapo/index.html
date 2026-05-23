@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slides Backend - Multi Repo + JWT + CORS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="slides-container">
+
+    <section class="slide">
+      <p class="subtitle">Clase práctica de Backend</p>
+      <h1>🚀 MULTI-REPO + JWT + CORS</h1>
+      <div class="card-list">
+        <div class="card">Cómo convertir un monorepo a multi-repo</div>
+        <div class="card">Autenticación segura con JWT</div>
+        <div class="card">Configuración de CORS entre frontend y backend</div>
+      </div>
+      <footer>🔐 Backend :3000 · 🎨 Frontend :5500</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Antes vs Ahora</p>
+      <h2>📦 MONOREPO vs MULTI-REPO</h2>
+      <div class="card-list">
+        <div class="card">Monorepo: todo en un solo proyecto</div>
+        <div class="card">Multi-Repo: frontend y backend separados</div>
+        <div class="card">Mayor escalabilidad y despliegue independiente</div>
+      </div>
+      <footer>Arquitectura moderna para producción</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Seguridad entre orígenes</p>
+      <h2>🔒 ¿Qué es CORS?</h2>
+      <div class="card-list">
+        <div class="card">Cross-Origin Resource Sharing</div>
+        <div class="card">Permite la comunicación entre distintos puertos</div>
+        <div class="card">El backend decide quién puede acceder</div>
+      </div>
+      <footer>localhost:5500 → localhost:3000</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Autenticación moderna</p>
+      <h2>🔐 ¿Qué es JWT?</h2>
+      <div class="card-list">
+        <div class="card">JSON Web Token = pase digital</div>
+        <div class="card">Header + Payload + Signature</div>
+        <div class="card">Protección de rutas y validación de usuarios</div>
+      </div>
+      <footer>Seguridad + Middleware + Login</footer>
+    </section>
+
+  
+    <section class="slide">
+      <p class="subtitle">CORS en acción</p>
+      <h2>🔄 CORS EN ACCIÓN</h2>
+      <div class="card-list">
+        <div class="card">Sin CORS → navegador bloquea</div>
+        <div class="card">Con CORS → backend autoriza</div>
+        <div class="card">Frontend recibe los datos</div>
+      </div>
+      <footer>Seguridad del navegador</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Same Origin Policy</p>
+      <h2>🎯 REGLA DEL MISMO ORIGEN</h2>
+      <div class="card-list">
+        <div class="card">Protocolo + dominio + puerto</div>
+        <div class="card">Cambiar puerto cambia el origen</div>
+        <div class="card">localhost ≠ 127.0.0.1</div>
+      </div>
+      <footer>Control de acceso entre apps</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Login seguro</p>
+      <h2>🔄 FLUJO JWT</h2>
+      <div class="card-list">
+        <div class="card">Usuario envía credenciales</div>
+        <div class="card">Backend genera token</div>
+        <div class="card">Frontend guarda token</div>
+      </div>
+      <footer>jwt.sign() + localStorage</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Código real</p>
+      <h2>📝 JWT EN CÓDIGO</h2>
+      <div class="card-list">
+        <div class="card">jwt.sign() crea token</div>
+        <div class="card">jwt.verify() valida token</div>
+        <div class="card">JWT_SECRET en .env</div>
+      </div>
+      <footer>Buenas prácticas de seguridad</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Protección de rutas</p>
+      <h2>🛡️ MIDDLEWARE</h2>
+      <div class="card-list">
+        <div class="card">Petición → Middleware → Controlador</div>
+        <div class="card">Valida token antes del acceso</div>
+        <div class="card">401 si no autorizado</div>
+      </div>
+      <footer>requireAuth()</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Frontend</p>
+      <h2>💾 TOKEN EN FRONTEND</h2>
+      <div class="card-list">
+        <div class="card">Guardar en localStorage</div>
+        <div class="card">Enviar Authorization Bearer</div>
+        <div class="card">Eliminar token al logout</div>
+      </div>
+      <footer>Persistencia de sesión</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Archivos</p>
+      <h2>📁 MODIFICACIONES</h2>
+      <div class="card-list">
+        <div class="card">index.js con CORS</div>
+        <div class="card">login.js + dashboard.js</div>
+        <div class="card">.env + package.json</div>
+      </div>
+      <footer>Backend + Frontend</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Comparativa</p>
+      <h2>⚖️ MONOREPO vs MULTI-REPO</h2>
+      <div class="card-list">
+        <div class="card">Monorepo = simple</div>
+        <div class="card">Multi-repo = escalable</div>
+        <div class="card">Deploy independiente</div>
+      </div>
+      <footer>Arquitectura profesional</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Proceso completo</p>
+      <h2>🔄 LOGIN + DASHBOARD</h2>
+      <div class="card-list">
+        <div class="card">POST login → token</div>
+        <div class="card">GET clientes → validación</div>
+        <div class="card">Logout → eliminar token</div>
+      </div>
+      <footer>Flujo completo de autenticación</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Problemas frecuentes</p>
+      <h2>⚠️ ERRORES COMUNES</h2>
+      <div class="card-list">
+        <div class="card">CORS blocked</div>
+        <div class="card">401 Unauthorized</div>
+        <div class="card">ERR_CONNECTION_REFUSED</div>
+      </div>
+      <footer>Debug rápido</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Terminal</p>
+      <h2>💻 COMANDOS ÚTILES</h2>
+      <div class="card-list">
+        <div class="card">npm install / npm run dev</div>
+        <div class="card">live-server puerto 5500</div>
+        <div class="card">curl para pruebas rápidas</div>
+      </div>
+      <footer>Setup rápido</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Resumen</p>
+      <h2>📌 RESUMEN FINAL</h2>
+      <div class="card-list">
+        <div class="card">Login → Token → Headers</div>
+        <div class="card">Seguridad + Escalabilidad</div>
+        <div class="card">Separación de responsabilidades</div>
+      </div>
+      <footer>Conceptos clave</footer>
+    </section>
+
+    <section class="slide">
+      <p class="subtitle">Repaso</p>
+      <h2>❓ PREGUNTAS PARA CLASE</h2>
+      <div class="card-list">
+        <div class="card">¿Por qué CORS bloquea?</div>
+        <div class="card">¿Qué pasa si roban el JWT?</div>
+        <div class="card">¿Qué ventaja tiene Multi-Repo?</div>
+      </div>
+      <footer>Participación en clase</footer>
+    </section>
+<!-- actividad borrada -->
+    <section class="slide">
+      <p class="subtitle">Recursos</p>
+      <h2>📚 RECURSOS ADICIONALES</h2>
+      <div class="card-list">
+        <div class="card">jwt.io</div>
+        <div class="card">Express Docs</div>
+        <div class="card">MDN sobre CORS</div>
+      </div>
+      <footer>Material complementario</footer>
+    </section>
+    <section>
+      <h1>lista de verificacion:</h1>
+      
+    </section>
+  </main>
+
+</body>
+</html>

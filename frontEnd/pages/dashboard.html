@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Sistema de Clientes</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="dashboard-page">
+    
+    <div class="container-fluid">
+        <div class="row">
+            
+            <!-- SIDEBAR -->
+            <div class="col-md-3 col-lg-2 sidebar p-0">
+                <div class="sidebar-header">
+                    <i class="fas fa-users fa-2x mb-2 text-white"></i>
+                    <h4>Mi App</h4>
+                    <small id="userName" class="text-white-50">Cargando...</small>
+                </div>
+                
+                <nav class="sidebar-nav">
+                    <a href="#" onclick="cargarClientes()" class="active">
+                        <i class="fas fa-list"></i> Clientes
+                    </a>
+                    <a href="#" onclick="cargarMiPerfil()">
+                        <i class="fas fa-user"></i> Mi Perfil
+                    </a>
+                    <hr style="border-color: rgba(255,255,255,0.1); margin: 10px 0;">
+                    <a href="#" onclick="logout()">
+                        <i class="fas fa-sign-out-alt"></i> Cerrar Sesión
+                    </a>
+                </nav>
+            </div>
+            
+            <!-- MAIN CONTENT -->
+            <div class="col-md-9 col-lg-10 main-content">
+                
+                <div class="main-header">
+                    <h2><i class="fas fa-tachometer-alt me-2"></i>Panel de Control</h2>
+                    <button class="btn btn-primary" onclick="cargarClientes()">
+                        <i class="fas fa-sync-alt me-2"></i>Actualizar
+                    </button>
+                </div>
+                
+                <div id="contenido">
+                    <div class="alert alert-info">
+                        <i class="fas fa-info-circle me-2"></i>
+                        Bienvenido al sistema de gestión de clientes
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    <!-- Dashboard JS -->
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>
